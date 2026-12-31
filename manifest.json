@@ -1,0 +1,24 @@
+{
+  "name": "Sức khoẻ và giấy tờ",
+  "short_name": "Sức khoẻ",
+  "description": "Nhắc lịch uống thuốc, theo dõi xét nghiệm và lịch tái khám.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f4f7f6",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "/suckhoe_icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/suckhoe_icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
